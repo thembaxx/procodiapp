@@ -1,2 +1,8 @@
 allowBuilds:
   esbuild: false
+overrides:
+  # cheerio-select 2.1.0 (latest) pins css-what ^6; all 6.x has open
+  # stack-exhaustion advisories fixed in css-what 8.1.0. cheerio-select and
+  # css-select use css-what's parse API, which v8 keeps. Verified with the
+  # full test suite and a cheerio selector smoke check before merging.
+  "css-what@6": ^8.1.0
