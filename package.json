@@ -20,8 +20,8 @@
     "discover": "node --conditions=react-server --import tsx scripts/discover-promotions.ts"
   },
   "dependencies": {
-    "@hugeicons/core-free-icons": "4.4.0",
-    "@hugeicons/react": "1.1.10",
+    "@hugeicons/core-free-icons": "4.5.0",
+    "@hugeicons/react": "1.1.11",
     "@vercel/analytics": "^2.0.1",
     "cheerio": "1.2.0",
     "motion": "15.0.2",
