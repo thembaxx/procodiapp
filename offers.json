@@ -13,8 +13,8 @@
       "sourceName": "Woolworths",
       "sourceUrl": "https://www.woolworths.co.za/content/look/mydifference-plus-joinplus/_/A-cmp216901",
       "foundAt": "2026-10-08T20:30:00.000Z",
-      "checkedAt": "2026-12-19T10:04:13.036Z",
-      "validUntil": "2026-12-20T10:04:13.036Z",
+      "checkedAt": "2026-12-19T19:51:15.628Z",
+      "validUntil": "2026-12-20T19:51:15.628Z",
       "verified": false,
       "evidence": "Get free delivery when you shop Woolies online",
       "collectionMethod": "reviewed_source"
@@ -32,14 +32,14 @@
       "sourceName": "Makro terms of use",
       "sourceUrl": "https://www.makro.co.za/pages/terms-of-use",
       "foundAt": "2026-10-08T20:30:00.000Z",
-      "checkedAt": "2026-12-19T10:04:04.146Z",
-      "validUntil": "2026-12-20T10:04:04.146Z",
+      "checkedAt": "2026-12-19T19:51:04.290Z",
+      "validUntil": "2026-12-20T19:51:04.290Z",
       "verified": false,
       "evidence": "a discount of up to 5% (five percent) applies to selected food items",
       "collectionMethod": "reviewed_source"
     }
   ],
-  "updatedAt": "2026-12-19T10:04:13.944Z",
+  "updatedAt": "2026-12-19T19:51:19.425Z",
   "checks": [
     {
       "storeId": "checkers",
@@ -55,11 +55,11 @@
     },
     {
       "storeId": "pnp",
-      "status": "checked",
-      "pages": 1,
+      "status": "unavailable",
+      "pages": 0,
       "searched": false,
-      "extractedPages": 1,
-      "parsedPages": 1,
+      "extractedPages": 0,
+      "parsedPages": 0,
       "fallback": "unconfigured",
       "fallbackOffers": 0,
       "candidates": 0,
@@ -102,13 +102,14 @@
     {
       "storeId": "makro",
       "status": "checked",
-      "pages": 5,
+      "pages": 4,
       "searched": false,
       "extractedPages": 0,
-      "parsedPages": 5,
+      "parsedPages": 4,
       "fallback": "unconfigured",
       "fallbackOffers": 0,
-      "candidates": 0
+      "candidates": 0,
+      "message": "Some official promotion sources could not be checked."
     }
   ],
   "mode": "free_sources"
